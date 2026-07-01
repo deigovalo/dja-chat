@@ -1,4 +1,4 @@
-# 🪐 DJA Chat — Real-Time Glassmorphic Messaging
+# 🪐 DJA Chat — Real-Time
 
 DJA Chat es una aplicación de mensajería instantánea por salas en tiempo real que combina la robustez de **NestJS** en el backend con la interactividad y elegancia de **Next.js** en el frontend, comunicados mediante **WebSockets (Socket.IO)** y diseñada con una estética premium de Vanilla CSS (Glassmorphism & Dark Mode).
 
